@@ -9,7 +9,7 @@ This is the implementation of our work: **“Towards Event Enhancement: A Unifie
 </tr>
 </table>
 
-## 🧠 Motivation
+## 💡 Motivation
 We aim to develop a unified framework for enhancing real-world event streams.
 
 <p align="center">
@@ -18,7 +18,7 @@ We aim to develop a unified framework for enhancing real-world event streams.
 
 [Download the original motivation figure (PDF)](assets/motivation.pdf)
 
-## Dual-Degradation Modeling
+## ⚙️ Dual-Degradation Modeling
 <table>
 <tr>
 <td align="center"><img src="assets/dual_source_video.gif" width="300"><br><b>Source video</b></td>
@@ -26,7 +26,7 @@ We aim to develop a unified framework for enhancing real-world event streams.
 </tr>
 </table>
 
-## Downstream Tasks Application
+## 📍 Downstream Tasks Application
 ### DSEC dataset
 <table>
 <tr>
