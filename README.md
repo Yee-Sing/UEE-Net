@@ -21,8 +21,8 @@ We aim to develop a unified framework for enhancing real-world event streams.
 ## Dual-Degradation Modeling
 <table>
 <tr>
-<td align="center"><img src="assets/dual_source_video.gif" width="380"><br><b>Source video</b></td>
-<td align="center"><img src="assets/dual_degraded_events.gif" width="380"><br><b>Degraded events</b></td>
+<td align="center"><img src="assets/dual_source_video.gif" width="300"><br><b>Source video</b></td>
+<td align="center"><img src="assets/dual_degraded_events.gif" width="300"><br><b>Degraded events</b></td>
 </tr>
 </table>
 
