@@ -30,8 +30,12 @@ We aim to develop a unified framework for enhancing real-world event streams.
 ### DSEC dataset
 <table>
 <tr>
-<td align="center"><img src="assets/dsec_raw_events.gif" style="height: 200px; width: auto;">
-<td align="center"><img src="assets/dsec_raw_reconstruction.gif" width="300"><br><b>Raw reconstruction</b></td>
+<td align="center">
+  <img src="assets/dsec_raw_events.gif" style="height: 160px; width: auto;"><br><b>Raw events</b>
+</td>
+<td align="center">
+  <img src="assets/dsec_raw_reconstruction.gif" style="height: 160px; width: auto;"><br><b>Raw reconstruction</b>
+</td>
 </tr>
 <tr>
 <td align="center"><img src="assets/dsec_enhanced_events.gif" width="300"><br><b>Enhanced events</b></td>
