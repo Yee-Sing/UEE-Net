@@ -13,7 +13,7 @@ This is the implementation of our work: **“Towards Event Enhancement: A Unifie
 We aim to develop a unified framework for enhancing real-world event streams.
 
 <p align="center">
-<img src="assets/motivation.png" width="60%" alt="Motivation illustration">
+<img src="assets/motivation.png" width="40%" alt="Motivation illustration">
 </p>
 
 [Download the original motivation figure (PDF)](assets/motivation.pdf)
