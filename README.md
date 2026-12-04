@@ -30,24 +30,24 @@ We aim to develop a unified framework for enhancing real-world event streams.
 ### DSEC dataset
 <table>
 <tr>
-<td align="center"><img src="assets/dsec_raw_events.gif" width="380"><br><b>Raw events</b></td>
-<td align="center"><img src="assets/dsec_raw_reconstruction.gif" width="380"><br><b>Raw reconstruction</b></td>
+<td align="center"><img src="assets/dsec_raw_events.gif" width="300"><br><b>Raw events</b></td>
+<td align="center"><img src="assets/dsec_raw_reconstruction.gif" width="300"><br><b>Raw reconstruction</b></td>
 </tr>
 <tr>
-<td align="center"><img src="assets/dsec_enhanced_events.gif" width="380"><br><b>Enhanced events</b></td>
-<td align="center"><img src="assets/dsec_enhanced_reconstruction.gif" width="380"><br><b>Enhanced reconstruction</b></td>
+<td align="center"><img src="assets/dsec_enhanced_events.gif" width="300"><br><b>Enhanced events</b></td>
+<td align="center"><img src="assets/dsec_enhanced_reconstruction.gif" width="300"><br><b>Enhanced reconstruction</b></td>
 </tr>
 </table>
 
 ### LED dataset
 <table>
 <tr>
-<td align="center"><img src="assets/led_raw_events.gif" width="380"><br><b>Raw events</b></td>
-<td align="center"><img src="assets/led_raw_reconstruction.gif" width="380"><br><b>Raw reconstruction</b></td>
+<td align="center"><img src="assets/led_raw_events.gif" width="300"><br><b>Raw events</b></td>
+<td align="center"><img src="assets/led_raw_reconstruction.gif" width="300"><br><b>Raw reconstruction</b></td>
 </tr>
 <tr>
-<td align="center"><img src="assets/led_enhanced_events.gif" width="380"><br><b>Enhanced events</b></td>
-<td align="center"><img src="assets/led_enhanced_reconstruction.gif" width="380"><br><b>Enhanced reconstruction</b></td>
+<td align="center"><img src="assets/led_enhanced_events.gif" width="300"><br><b>Enhanced events</b></td>
+<td align="center"><img src="assets/led_enhanced_reconstruction.gif" width="300"><br><b>Enhanced reconstruction</b></td>
 </tr>
 </table>
 
