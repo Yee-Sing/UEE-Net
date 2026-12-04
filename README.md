@@ -1,13 +1,12 @@
 # UEE-Net
-  
 
 This is the implementation of our work: **“Towards Event Enhancement: A Unified Framework for Event Denoising and Completion.”**
 
 <table>
   <tr>
-    <td align="center"><img src="assets/overview_raw_events.gif" width="100%"><br><b>The raw events</b></td>
-    <td align="center"><img src="assets/overview_enhanced_events.gif" width="100%"><br><b>The enhanced events</b></td>
-    <td align="center"><img src="assets/overview_active_excited_events.gif" width="100%"><br><b>The active-excited events</b></td>
+    <td align="center"><img src="assets/overview_raw_events.gif" width="300"><br><b>The raw events</b></td>
+    <td align="center"><img src="assets/overview_enhanced_events.gif" width="300"><br><b>The enhanced events</b></td>
+    <td align="center"><img src="assets/overview_active_excited_events.gif" width="300"><br><b>The active-excited events</b></td>
   </tr>
 </table>
 
@@ -25,8 +24,8 @@ We aim to develop a unified framework for enhancing real-world event streams.
 
 <table>
   <tr>
-    <td align="center"><img src="assets/dual_source_video.gif" width="100%"><br><b>Source video</b></td>
-    <td align="center"><img src="assets/dual_degraded_events.gif" width="100%"><br><b>Degraded events</b></td>
+    <td align="center"><img src="assets/dual_source_video.gif" width="420"><br><b>Source video</b></td>
+    <td align="center"><img src="assets/dual_degraded_events.gif" width="420"><br><b>Degraded events</b></td>
   </tr>
 </table>
 
@@ -36,12 +35,12 @@ We aim to develop a unified framework for enhancing real-world event streams.
 
 <table>
   <tr>
-    <td align="center"><img src="assets/dsec_raw_events.gif" width="100%"><br><b>Raw events</b></td>
-    <td align="center"><img src="assets/dsec_raw_reconstruction.gif" width="100%"><br><b>Raw reconstruction</b></td>
+    <td align="center"><img src="assets/dsec_raw_events.gif" width="420"><br><b>Raw events</b></td>
+    <td align="center"><img src="assets/dsec_raw_reconstruction.gif" width="420"><br><b>Raw reconstruction</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/dsec_enhanced_events.gif" width="100%"><br><b>Enhanced events</b></td>
-    <td align="center"><img src="assets/dsec_enhanced_reconstruction.gif" width="100%"><br><b>Enhanced reconstruction</b></td>
+    <td align="center"><img src="assets/dsec_enhanced_events.gif" width="420"><br><b>Enhanced events</b></td>
+    <td align="center"><img src="assets/dsec_enhanced_reconstruction.gif" width="420"><br><b>Enhanced reconstruction</b></td>
   </tr>
 </table>
 
@@ -49,12 +48,12 @@ We aim to develop a unified framework for enhancing real-world event streams.
 
 <table>
   <tr>
-    <td align="center"><img src="assets/led_raw_events.gif" width="100%"><br><b>Raw events</b></td>
-    <td align="center"><img src="assets/led_raw_reconstruction.gif" width="100%"><br><b>Raw reconstruction</b></td>
+    <td align="center"><img src="assets/led_raw_events.gif" width="420"><br><b>Raw events</b></td>
+    <td align="center"><img src="assets/led_raw_reconstruction.gif" width="420"><br><b>Raw reconstruction</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/led_enhanced_events.gif" width="100%"><br><b>Enhanced events</b></td>
-    <td align="center"><img src="assets/led_enhanced_reconstruction.gif" width="100%"><br><b>Enhanced reconstruction</b></td>
+    <td align="center"><img src="assets/led_enhanced_events.gif" width="420"><br><b>Enhanced events</b></td>
+    <td align="center"><img src="assets/led_enhanced_reconstruction.gif" width="420"><br><b>Enhanced reconstruction</b></td>
   </tr>
 </table>
 
